@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.agents/
+test-results/
+playwright-report/
+.gemini/
+.cache/
+.local/
+.npm/
+.pnpm-store/
+*.log
